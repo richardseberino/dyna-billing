@@ -12,6 +12,26 @@ Coleta o billing diário da sua conta Dynatrace (Dynatrace Platform Subscription
                                                   └────────────┘
 ```
 
+## Telas
+
+> Capturas feitas com dados fictícios (`DT_MOCK=true`).
+
+**Resumo do orçamento:** veredito, saldo, média diária permitida e as médias recentes.
+
+![Dashboard: resumo do orçamento](docs/screenshots/dashboard.png)
+
+**Custo diário por ambiente** comparado com a média permitida, e o custo por recurso no período.
+
+![Custo diário por ambiente e por recurso](docs/screenshots/custo-diario.png)
+
+**Custo por recurso ao longo do tempo**, com a variação em relação ao período anterior.
+
+![Custo por recurso ao longo do período](docs/screenshots/recursos-tempo.png)
+
+**Custo por ambiente e tipo de recurso.**
+
+![Custo por ambiente e tipo de recurso](docs/screenshots/ambientes.png)
+
 ## Início rápido
 
 ```bash
